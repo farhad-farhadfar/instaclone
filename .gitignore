@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Capacitor / Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor.settings.gradle.bak
+android/.idea/
+*.apk
+!InstaClone-1.0.0-debug.apk
+*.aab
+*.keystore
+!android/app/debug.keystore
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local build tooling (Android SDK, Gradle caches, sandbox home)
+.gradle-home/
+.android-sdk/
+.home/
+.uv-cache/
+.tmp/
